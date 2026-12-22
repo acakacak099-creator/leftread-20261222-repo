@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "Left on Read, One Sentence: Your Funniest Excuse": a small program whose output is one funny sentence excusing leaving someone on read without replying, following the kit rules.
